@@ -7,7 +7,7 @@ Utils.sh contains the following modules:
 * datetime provides datetime related commands [wiki]()
 * import gives useful import features from file to git to ftp
 * map takes the idea from Java and lives as an key-value array
-* queue is a classic queue datastructure [wiki]()
+* queue is a classic queue datastructure [wiki](https://github.com/torokmark/utils.sh/wiki/Queue)
 * random gives handy subcommands to random generation
 * stack implements a stack data structure
 * string provides very rich subcommands to string manipulation
