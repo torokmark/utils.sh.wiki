@@ -59,7 +59,7 @@ The number of seconds since the Epoch, 1970-01-01 00:00:00 +0000 (UTC).
 
 The second as a decimal number (range 00 to 60).    
 **Example** : `date second`  
-Note: The range is up to 60 to allow for occasional leap seconds.
+**Note** : The range is up to 60 to allow for occasional leap seconds.
 
 #### `day_of_week`
 
