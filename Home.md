@@ -9,6 +9,6 @@ Utils.sh contains the following modules:
 * map takes the idea from Java and lives as an key-value array [wiki](https://github.com/torokmark/utils.sh/wiki/Map)
 * queue is a classic queue datastructure [wiki](https://github.com/torokmark/utils.sh/wiki/Queue)
 * random gives handy subcommands to random generation
-* stack implements a stack data structure
+* stack implements a stack data structure [wiki](https://github.com/torokmark/utils.sh/wiki/Stack)
 * string provides very rich subcommands to string manipulation
 
