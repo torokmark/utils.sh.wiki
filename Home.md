@@ -3,7 +3,7 @@ Utils.sh is a shell script library intended to provide data structures and gener
 Utils.sh contains the following modules:
 
 * aggregate is a simple set data structure [wiki](https://github.com/torokmark/utils.sh/wiki/Aggregate)
-* console provides refined printing into the std output [wiki]()
+* console provides refined printing into the std output
 * date provides datetime related commands [wiki](https://github.com/torokmark/utils.sh/wiki/Date)
 * import gives useful import features from file to git to ftp
 * map takes the idea from Java and lives as an key-value array [wiki](https://github.com/torokmark/utils.sh/wiki/Map)
