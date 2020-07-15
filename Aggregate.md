@@ -1,10 +1,10 @@
 # Aggregate
 
-#### `create`
+#### `erase`
 
 It creates a new aggregate.   
 **Precondition** : it requires the name of the aggregate  
-**Example** : `aggregate create fruits`  
+**Example** : `aggregate erase fruits`  
 **Note** : The created aggregate will be in the global scope. Under the hood it is an associative array.  
 
 #### `add`
