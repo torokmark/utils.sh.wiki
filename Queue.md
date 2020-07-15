@@ -1,10 +1,10 @@
 # Queue
 
-#### `clear`
+#### `erase`
 
 Removes all elements from queue.   
 **Precondition** : it requires the name of the queue.   
-**Example** : `queue clear fruits`  
+**Example** : `queue erase fruits`  
 
 #### `create`
 
