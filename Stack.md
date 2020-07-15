@@ -13,11 +13,11 @@ It put an element to stack.
 **Precondition** : it requires the name of the stack and the element.    
 **Example** : `stack push fruits apple`   
 
-#### `clear`
+#### `erase`
 
 Removes all elements from stack.   
 **Precondition** : it requires the name of the stack.    
-**Example** : `stack clear fruits`   
+**Example** : `stack erase fruits`   
 
 #### `size`
 
