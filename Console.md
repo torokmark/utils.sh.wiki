@@ -1,6 +1,6 @@
 # Console
 
-All prints out the argument string in different colors.
+All print out the argument string in different colors.
 
 * `log_success`: green
 * `log_failure`: red
