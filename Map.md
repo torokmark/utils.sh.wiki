@@ -1,10 +1,10 @@
 # Map
 
-#### `create`
+#### `erase`
 
 It creates a new map.  
 **Precondition** : it requires the name of the map  
-**Example** : `map create fruits`  
+**Example** : `map erase fruits`  
 **Note** : The created map will be in the global scope. Under the hood it is an associative array.  
 
 #### `add`
